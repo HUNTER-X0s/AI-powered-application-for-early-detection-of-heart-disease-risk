@@ -1,0 +1,63 @@
+{
+  "rf_params": {
+    "max_depth": null,
+    "min_samples_split": 5,
+    "n_estimators": 500
+  },
+  "svm_params": {
+    "kernel": "rbf",
+    "gamma": "scale",
+    "C": 10
+  },
+  "nn_params": {
+    "batch_size": 32,
+    "epochs": 50,
+    "model__dropout_rate": 0.2,
+    "model__input_dim": 19,
+    "model__learning_rate": 0.001
+  },
+  "rfe_features": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "lasso_features": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    14,
+    15,
+    17
+  ],
+  "common_features": [
+    0,
+    1
+  ],
+  "total_original_features": 19,
+  "rfe_num_features": 19,
+  "lasso_num_features": 13,
+  "common_num_features": 2
+}
